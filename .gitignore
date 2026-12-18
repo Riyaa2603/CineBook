@@ -1,0 +1,13 @@
+# Compiled Java files
+*.class
+
+# IDE / OS junk
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local JDBC driver and generated application output
+lib/*.jar
+invoices/
+booking_history.csv
